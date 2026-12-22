@@ -1,0 +1,10 @@
+{
+  "loader": "neoforge:obj",
+  "model": "aeroengines:models/obj/radial_item.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "aeroengines:block/case"
+  },
+  "parent": "minecraft:block/block"
+}

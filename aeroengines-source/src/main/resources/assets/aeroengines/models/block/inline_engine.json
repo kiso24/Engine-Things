@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "aeroengines:models/obj/inline.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "aeroengines:block/case"
+  }
+}

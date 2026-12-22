@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "aeroengines:block/hose_hook"
+    },
+    "facing=down": {
+      "model": "aeroengines:block/hose_hook",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "aeroengines:block/hose_hook",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "aeroengines:block/hose_hook",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "aeroengines:block/hose_hook",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "aeroengines:block/hose_hook",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

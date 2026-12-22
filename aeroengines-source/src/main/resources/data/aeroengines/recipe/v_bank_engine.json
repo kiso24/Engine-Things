@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "PSP",
+    "BIB"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "create:brass_ingot"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "P": {
+      "item": "aeroengines:engine_piston"
+    }
+  },
+  "result": {
+    "id": "aeroengines:v_bank_engine",
+    "count": 1
+  }
+}

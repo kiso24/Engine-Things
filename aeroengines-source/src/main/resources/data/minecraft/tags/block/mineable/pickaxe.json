@@ -1,0 +1,14 @@
+{
+  "values": [
+    "aeroengines:inline_engine",
+    "aeroengines:boxer_engine",
+    "aeroengines:v_bank_engine",
+    "aeroengines:a_bank_engine",
+    "aeroengines:radial_engine",
+    "aeroengines:large_radial_engine",
+    "aeroengines:rotary_engine",
+    "aeroengines:turboprop_engine",
+    "aeroengines:hose_connector",
+    "aeroengines:hose_hook"
+  ]
+}

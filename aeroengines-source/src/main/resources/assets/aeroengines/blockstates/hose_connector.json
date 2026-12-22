@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "facing=up,output=false": {
+      "model": "aeroengines:block/hose_connector_in"
+    },
+    "facing=up,output=true": {
+      "model": "aeroengines:block/hose_connector_out"
+    },
+    "facing=down,output=false": {
+      "model": "aeroengines:block/hose_connector_in",
+      "x": 180
+    },
+    "facing=down,output=true": {
+      "model": "aeroengines:block/hose_connector_out",
+      "x": 180
+    },
+    "facing=north,output=false": {
+      "model": "aeroengines:block/hose_connector_in",
+      "x": 90
+    },
+    "facing=north,output=true": {
+      "model": "aeroengines:block/hose_connector_out",
+      "x": 90
+    },
+    "facing=south,output=false": {
+      "model": "aeroengines:block/hose_connector_in",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,output=true": {
+      "model": "aeroengines:block/hose_connector_out",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east,output=false": {
+      "model": "aeroengines:block/hose_connector_in",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,output=true": {
+      "model": "aeroengines:block/hose_connector_out",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west,output=false": {
+      "model": "aeroengines:block/hose_connector_in",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,output=true": {
+      "model": "aeroengines:block/hose_connector_out",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

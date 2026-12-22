@@ -1,0 +1,30 @@
+newmtl case
+map_Kd aeroengines:block/case
+
+newmtl cyl
+map_Kd aeroengines:block/cyl
+
+newmtl fin
+map_Kd aeroengines:block/fin
+
+newmtl brass
+map_Kd aeroengines:block/brass
+
+newmtl pipe
+map_Kd aeroengines:block/pipe
+
+newmtl dark
+map_Kd aeroengines:block/dark
+
+newmtl paint
+map_Kd aeroengines:block/paint
+
+newmtl orange
+map_Kd aeroengines:block/orange
+
+newmtl cyan
+map_Kd aeroengines:block/cyan
+
+newmtl hose
+map_Kd aeroengines:block/hose
+

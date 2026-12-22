@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "aeroengines:block/v_bank_engine"
+    },
+    "facing=south": {
+      "model": "aeroengines:block/v_bank_engine",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "aeroengines:block/v_bank_engine",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "aeroengines:block/v_bank_engine",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "aeroengines:block/v_bank_engine",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "aeroengines:block/v_bank_engine",
+      "x": 90
+    }
+  }
+}

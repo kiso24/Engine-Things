@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "aeroengines:block/rotary_engine"
+    },
+    "facing=south": {
+      "model": "aeroengines:block/rotary_engine",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "aeroengines:block/rotary_engine",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "aeroengines:block/rotary_engine",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "aeroengines:block/rotary_engine",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "aeroengines:block/rotary_engine",
+      "x": 90
+    }
+  }
+}

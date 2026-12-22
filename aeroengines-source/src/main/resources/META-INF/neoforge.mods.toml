@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="aeroengines"
+version="1.0.0"
+displayName="Aero Engines"
+description='''Aircraft engines and fluid hoses for Create. Engines burn any fluid except water.'''
+
+[[dependencies.aeroengines]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.235,)"
+[[dependencies.aeroengines]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+[[dependencies.aeroengines]]
+modId="create"
+type="required"
+versionRange="[6.0.10,)"
+ordering="AFTER"
